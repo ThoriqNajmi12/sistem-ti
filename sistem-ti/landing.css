@@ -1,0 +1,253 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #0f172a;
+    background: #ffffff;
+}
+
+/* HEADER */
+.header {
+    background: #eef4fb;
+    border-bottom: 1px solid #dbe5f1;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: auto;
+}
+
+.brand-text {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    gap: 36px;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 20px;
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.logout {
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    height: calc(100vh - 90px);
+    background: #0b2b44;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+    color: #1f2937;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero {
+        height: auto;
+    }
+
+    .hero-image {
+        height: auto;
+    }
+}
+/* SERVICES */
+.services {
+    padding: 80px 32px;
+    background: #f8fafc;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 48px;
+}
+
+.services-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+}
+
+.service-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0,0,0,0.1);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+/* CARD SEBAGAI LINK */
+.service-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    position: relative;
+}
+
+.service-card::after {
+    content: "→";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.service-card:hover::after {
+    opacity: 0.4;
+}
+
+/* DETAIL PAGE */
+.detail {
+    padding: 60px 32px;
+    background: #f8fafc;
+}
+
+.detail-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.breadcrumb {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #64748b;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #1e3a8a;
+}
+
+.detail-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #0f172a;
+}
+
+.detail-desc {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+    color: #334155;
+}
+
+.detail-list {
+    padding-left: 20px;
+    margin-bottom: 32px;
+}
+
+.detail-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #334155;
+}
+
+.detail-action {
+    margin-top: 24px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
